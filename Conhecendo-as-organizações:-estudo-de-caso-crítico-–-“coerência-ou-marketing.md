@@ -1,4 +1,3 @@
-Aqui estão as instruções detalhadas e a estrutura da atividade **"Conhecendo as organizações: estudo de caso crítico – 'coerência ou marketing?'"**, focada na análise de Missão, Visão, Valores e Diretrizes Organizacionais (Estudo de Caso Microsoft vs. Natura):
 
 ```markdown
 # Instruções: Estudo de Caso Crítico – "Coerência ou Marketing?"
